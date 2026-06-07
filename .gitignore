@@ -1,0 +1,5 @@
+.venv/
+config.md
+sample_output/
+__pycache__/
+*.pyc
