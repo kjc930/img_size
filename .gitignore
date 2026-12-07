@@ -3,3 +3,88 @@ config.md
 sample_output/
 __pycache__/
 *.pyc
+
+# === shared ignore: source only on GitHub ===
+
+# Python / Node
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+node_modules/
+
+# Virtual envs
+venv/
+env/
+ENV/
+.namecard/
+
+# Secrets / certs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build / release artifacts
+build/
+dist/
+installer/
+release/
+**/bin/
+**/obj/
+*.exe
+*.msi
+*.dll
+*.pdb
+*.pkg
+*.pyz
+*.spec
+*.manifest
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Media
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.ico
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Logs / runtime data
+*.log
+logs/
+scan_logs/
+*.tmp
+*.temp
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
